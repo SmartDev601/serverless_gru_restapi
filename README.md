@@ -240,6 +240,13 @@ git push origin main
      - Successful deployment status
    - Add these screenshots to the README or a separate `CI_CD_SCREENSHOTS.md` file
 
+3. **CI/CD Screenshots:**
+   - After the first successful deployment, take screenshots of:
+     - GitHub Actions workflow run
+     - Deployment logs
+     - Successful deployment status
+   - Add these screenshots to the README or a separate `CI_CD_SCREENSHOTS.md` file
+
 ## 🧪 Testing
 
 ### Backend Testing
@@ -394,6 +401,21 @@ serverless logs -f createTask --tail
    - Check IAM permissions
    - Verify table name in environment variables
 
+## 🎥 Video Walkthrough
+
+**Required:** A video walkthrough must be recorded using [Loom.com](https://www.loom.com) demonstrating:
+- Application architecture
+- Code structure and organization
+- Infrastructure as Code (serverless.yml)
+- CI/CD pipeline setup and execution
+- Frontend features and responsive design
+- Deployment process
+- Any additional areas to highlight skills
+
+**Guidance:** See `VIDEO_CHECKLIST.md` for a detailed checklist of what to cover in the video.
+
+**Video URL:** [Add your Loom video URL here after recording]
+
 ## 📚 Additional Resources
 
 - [Serverless Framework Docs](https://www.serverless.com/framework/docs)
@@ -401,3 +423,7 @@ serverless logs -f createTask --tail
 - [AWS API Gateway Docs](https://docs.aws.amazon.com/apigateway/)
 - [AWS Cognito Docs](https://docs.aws.amazon.com/cognito/)
 - [Material-UI Docs](https://mui.com/)
+
+---
+
+**Note:** Remember to update the frontend `.env` file with your actual AWS resource IDs after deploying the backend!
