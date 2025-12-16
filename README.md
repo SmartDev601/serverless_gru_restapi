@@ -233,6 +233,13 @@ The GitHub Actions workflow automatically deploys on push to `main`/`master` bra
 git push origin main
 ```
 
+3. **CI/CD Screenshots:**
+   - After the first successful deployment, take screenshots of:
+     - GitHub Actions workflow run
+     - Deployment logs
+     - Successful deployment status
+   - Add these screenshots to the README or a separate `CI_CD_SCREENSHOTS.md` file
+
 ## 🧪 Testing
 
 ### Backend Testing
