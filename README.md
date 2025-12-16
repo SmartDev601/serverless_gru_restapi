@@ -183,6 +183,29 @@ The application is fully responsive and optimized for:
 - **Filtering**: Filter tasks by status and priority
 - **Authentication**: Sign up and sign in pages with email verification
 
+## 🌐 Application Entry Point
+
+### React Application URL
+
+**Local Development:**
+- Entry Point URL: `http://localhost:3000`
+
+**Production Deployment:**
+- Entry Point URL: `[YOUR_DEPLOYED_URL_HERE]`
+  - Example: `https://task-manager-app.netlify.app`
+  - Or: `https://your-domain.com`
+  - Or: `https://your-cloudfront-url.cloudfront.net`
+
+> **Note:** After deploying the React application to your chosen hosting platform (Netlify, Vercel, AWS S3+CloudFront, etc.), update this section with the actual production URL.
+
+### Backend API Endpoint
+
+**API Gateway URL:**
+- Development: `https://[api-id].execute-api.us-east-1.amazonaws.com/dev`
+- Production: `https://[api-id].execute-api.us-east-1.amazonaws.com/prod`
+
+> **Note:** Get the actual API Gateway URL from the deployment outputs after running `npm run deploy:dev` or `npm run deploy:prod`.
+
 ## 🔄 CI/CD Pipeline
 
 The GitHub Actions workflow automatically deploys on push to `main`/`master` branch:
